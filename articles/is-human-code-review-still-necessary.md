@@ -1,5 +1,5 @@
 ---
-emoji: 🕵️
+emoji: 🔍️
 published: true
 title: 人間のコードレビュー、本当に必要ですか？
 topics: ['ai', 'aiエージェント', 'コードレビュー', '自動テスト']
