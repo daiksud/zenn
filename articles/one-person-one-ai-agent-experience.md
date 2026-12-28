@@ -1,6 +1,7 @@
 ---
 emoji: 🔓
 published: true
+published_at: 2026-06-24 01:40
 title: サービスにAIエージェント機能はいらない。必要なのは「個人のAIエージェントへの解放」だ
 topics: ['ai', 'aiエージェント', 'mcp', 'ux', 'design']
 type: idea

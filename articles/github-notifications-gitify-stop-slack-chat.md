@@ -1,6 +1,7 @@
 ---
 emoji: 🔔
 published: true
+published_at: 2026-06-18 21:16
 title: GitHub Notifications を使い倒したら、Slack でチャットしなくなった
 topics: ['github', 'slack', 'gitify', 'コミュニケーション', 'チーム開発']
 type: tech
