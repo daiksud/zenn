@@ -13,7 +13,13 @@ published_at: 2026-07-09 22:42
 ```
 
 [Zenn の公開日時の仕様](https://zenn.dev/zenn/articles/zenn-cli-guide)に合わせ、初回の公開日時を維持します。
-手元では `mise exec -- bun scripts/check-articles.mjs` で全記事を検証できます。
+Front Matter の同じ項目を複数回指定すると、公開設定を判定する前に検証が失敗します。
+手元では次の手順で全記事を検証できます。
+
+```sh
+mise exec -- bun install --frozen-lockfile --ignore-scripts
+mise exec -- bun scripts/check-articles.mjs
+```
 
 [Blog ワークフロー](.github/workflows/blog.yml) は記事の PR で公開日時を検証します。
 `main` の記事が変わると、同じ検証を通過した後で [daiksud.me](https://daiksud.me/posts) の再ビルドを依頼します。

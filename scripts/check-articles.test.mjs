@@ -22,3 +22,8 @@ test('rejects ambiguous publication status or broken front matter', () => {
   expect(() => checkArticle('---\npublished: "true"\n---\n')).toThrow('published');
   expect(() => checkArticle('---\npublished: true\n')).toThrow('Front Matter');
 });
+
+test('rejects duplicate fields before checking whether an article is a draft', () => {
+  expect(() => checkArticle(article('published: false'))).toThrow();
+  expect(() => checkArticle(article('published_at: 2026-07-09\npublished_at: 2026-07-09 22:42'))).toThrow();
+});

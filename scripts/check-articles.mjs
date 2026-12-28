@@ -1,8 +1,10 @@
+import { parse } from 'yaml';
+
 export function checkArticle(markdown) {
   const header = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(markdown);
   if (!header) throw new Error('Front Matter がありません。');
 
-  const data = Bun.YAML.parse(header[1]);
+  const data = parse(header[1]);
   if (data?.published === false) return;
   if (data?.published !== true) throw new Error('published に true または false を指定してください。');
 
