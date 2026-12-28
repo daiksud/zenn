@@ -1,9 +1,10 @@
 ---
-title: ハーネスエンジニアリングでハーネスをつける対象は、AI？ いいえ、あなたです。
 emoji: 🦺
-type: idea
-topics: ['ai', 'aiエージェント', 'チーム開発', 'security', 'ポエム']
 published: true
+published_at: 2026-04-30 23:20
+title: ハーネスエンジニアリングでハーネスをつける対象は、AI？ いいえ、あなたです。
+topics: ['ai', 'aiエージェント', 'チーム開発', 'security', 'ポエム']
+type: idea
 ---
 
 ~~[いいえ、ケフィアです。](https://www.google.com/search?q=%E3%81%84%E3%81%84%E3%81%88%E3%80%81%E3%82%B1%E3%83%95%E3%82%A3%E3%82%A2%E3%81%A7%E3%81%99)~~

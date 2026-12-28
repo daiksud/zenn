@@ -1,6 +1,7 @@
 ---
 emoji: 🏢
 published: true
+published_at: 2026-06-15 00:49
 title: AI時代のソフトウェア開発で求められる組織設計
 topics: ['ai', 'チーム開発', '組織設計', 'devops', 'ポエム']
 type: idea
